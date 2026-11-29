@@ -2,7 +2,7 @@
 Creating New Columns
 ====================
 
-In any VisiData sheet, you can create a blank column by typing :kbd:`za`. But VisiData also provides many powerful ways to create new, dyanamic columns. These are four of the most useful ways:
+In any VisiData sheet, you can create a blank column by typing :kbd:`za`. But VisiData also provides many powerful ways to create new, dynamic columns. These are four of the most useful ways:
 
 - Increments
 - Expressions (like functions in Excel, etc.)
